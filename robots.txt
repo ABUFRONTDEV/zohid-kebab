@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zohidkebab.uz/sitemap.xml
